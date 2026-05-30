@@ -1,0 +1,6 @@
+{
+  "name": "MKSoftPhone",
+  "description": "Secure VoIP softphone supporting SIPS TLS signaling, ZRTP media encryption, contact verification audits, and active telemetry logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
